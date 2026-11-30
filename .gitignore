@@ -1,6 +1,7 @@
 # Dependencias descargadas y resultado generado al compilar.
 node_modules/
 dist/
+/types/
 
 # Configuración del equipo y credenciales; conservamos la plantilla.
 .env
@@ -9,3 +10,7 @@ dist/
 
 # Metadatos locales de macOS.
 .DS_Store
+
+# Configuración del editor e historial local.
+/.vscode/
+/.history/
