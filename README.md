@@ -7,11 +7,15 @@ con OpenCells y Web Components, tomando Able Pro como referencia visual.
 
 ## Estado actual
 
-En desarrollo. Disponemos de una base mínima de OpenCells con dos páginas
-y navegación, construida con Lit y TypeScript.
+En desarrollo. Disponemos de páginas iniciales de Dashboard y Clientes,
+con navegación y una estructura compartida de cabecera, menú y pie.
 
-Se han comprobado el arranque en desarrollo, la navegación y la compilación
-con su previsualización local. Los módulos del CRM todavía no están implementados.
+La distribución se adapta a pantallas pequeñas mediante un menú superior
+provisional. El lateral contraíble y su apertura con hamburguesa están pendientes.
+
+Se han comprobado la navegación, el uso del menú con teclado, la compilación
+y la previsualización local. El CRUD, la autenticación y las métricas
+todavía no están implementados.
 
 ## Entorno de desarrollo
 
