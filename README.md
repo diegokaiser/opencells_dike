@@ -54,3 +54,24 @@ npm run preview
 `build` comprueba TypeScript y genera la aplicación en `dist/`.
 `preview` vuelve a compilar y sirve el resultado para revisarlo localmente;
 no es un servidor de producción.
+
+## Iconos e integración
+
+Utiliza `iconsax@0.1.1` para la lupa y el botón de limpiar.
+El módulo registra el elemento personalizado `iconsax-icon`.
+
+Los iconos gratuitos se cargan mediante peticiones a un manifiesto
+y archivos JSON por categoría, servidos desde los recursos del paquete.
+No requieren una clave ni consultas a los servidores de Iconsax.
+
+En esta aplicación, Vite necesita excluir `iconsax` del preprocesado
+mediante `optimizeDeps.exclude`. Se ha comprobado su funcionamiento
+tanto en desarrollo como en la previsualización del build.
+
+La futura publicación como paquete npm deberá verificar también
+la distribución de esos recursos y documentar la configuración
+que necesiten las aplicaciones consumidoras.
+
+Clientes incorpora un campo de búsqueda reutilizable con propiedades públicas,
+eventos de cambio, limpieza, iconos y soporte de teclado.
+El campo todavía no filtra datos.
